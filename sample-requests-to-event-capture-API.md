@@ -1,4 +1,4 @@
-POST (create an event)
+POST (create an event)    _Note: the oxa_dev cookie here is for Steve, generating my user_uuid_
 ```
 curl --location --request POST 'http://localhost:3000/api/v0/events' \
 --header 'Content-Type: application/json' \
